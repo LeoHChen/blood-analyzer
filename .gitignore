@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment and credentials
+.env
+*.env
+.env.*
+
+# Report images (contain personal medical data)
+reports/
+*.jpg
+*.jpeg
+*.png
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
